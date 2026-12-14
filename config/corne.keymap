@@ -33,10 +33,10 @@
                 raise_layer {
                         display-name = "command";
                         bindings = <
-   &bt BT_CLR  &trans  &kp PSCRN  &trans     &trans     &trans  &kp PG_UP     &trans        &kp UP      &trans      &trans  &trans
-   &bt BT_NXT  &trans  &trans     &trans     &trans     &trans  &kp PG_DN     &kp LEFT      &kp DOWN    &kp RIGHT   &trans  &trans
-   &bt BT_PRV  &trans  &kp RC(X)  &kp RC(C)  &kp RC(V)  &trans  &kp K_VOL_UP  &kp K_VOL_DN  &kp K_PREV  &kp K_NEXT  &trans  &trans
-                                  &trans     &trans     &none   &kp K_PP      &trans        &trans
+   &bt BT_CLR  &studio_unlock  &kp PSCRN  &trans     &trans     &trans  &kp PG_UP     &trans        &kp UP      &trans      &trans  &trans
+   &bt BT_NXT  &trans          &trans     &trans     &trans     &trans  &kp PG_DN     &kp LEFT      &kp DOWN    &kp RIGHT   &trans  &trans
+   &bt BT_PRV  &trans          &kp RC(X)  &kp RC(C)  &kp RC(V)  &trans  &kp K_VOL_UP  &kp K_VOL_DN  &kp K_PREV  &kp K_NEXT  &trans  &trans
+                                          &trans     &trans     &trans  &kp K_PP      &trans        &trans
                         >;
                 };
         };
