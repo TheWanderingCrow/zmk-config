@@ -46,7 +46,7 @@
                                 &trans  &trans  &trans  &trans  &trans  &trans     &trans   &trans  &trans  &trans  &trans  &trans
                                 &trans  &trans  &trans  &trans  &trans  &trans     &trans   &trans  &trans  &trans  &trans  &trans
                                 &trans  &trans  &trans  &trans  &trans  &trans     &trans   &trans  &trans  &trans  &trans  &trans
-                                                        &trans  &trans  &kp SPACE  &kp RET  &to 2   &trans
+                                                        &trans  &trans  &kp SPACE  &kp RET  &mo 2   &trans
                         >;
                 };
         };
